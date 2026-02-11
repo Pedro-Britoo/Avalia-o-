@@ -1,0 +1,6 @@
+	A inteligência Artificial em sua essência é uma forma de automação do conhecimento onde através de um montante de dados de informação a mesma possa ser repassada e armazenada, além da sua principal forma de usagem podemos citar a integração
+dentro das áreas da saúde ,inovação, ciência.
+
+	Dentro de sua imersa atuação ela vem com praticas para facilitar o cotidiano,
+por exemplo por dentro da área de infraestrutura como Linux podemos usar a IA para montar zonas reversas automaticamente, ou criar automações apartir do N8N usando IA para
+automatizar leituras de conversas e replicar um redirecionamento de pagina para cada experiencia
